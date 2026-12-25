@@ -1,0 +1,294 @@
+[
+ {
+  "id": "en01",
+  "lang": "en",
+  "question": "Do I get charged anything if I pay off the whole loan early?",
+  "expected": [
+   "early_repayment.md > Overview",
+   "product_overview.md > Key features",
+   "rates_and_fees.md > Fees"
+  ],
+  "note": "answer appears in 3 places",
+  "reference": "No. Repaying early, in full or in part, is free: there is no early repayment fee."
+ },
+ {
+  "id": "en02",
+  "lang": "en",
+  "question": "If I pay extra this month, can I skip next month's payment?",
+  "expected": [
+   "early_repayment.md > Things to know"
+  ],
+  "note": "hard: needs a detail section",
+  "reference": "No. An extra payment doesn't replace the next monthly instalment; it is still due on its usual date."
+ },
+ {
+  "id": "en03",
+  "lang": "en",
+  "question": "I'm a freelancer, how do I prove my income?",
+  "expected": [
+   "applying.md > Step 2: Apply"
+  ],
+  "note": "'freelancer' vs 'self-employed'"
+ },
+ {
+  "id": "en04",
+  "lang": "en",
+  "question": "How long until I hear back after applying?",
+  "expected": [
+   "applying.md > Step 3: Decision"
+  ],
+  "note": ""
+ },
+ {
+  "id": "en05",
+  "lang": "en",
+  "question": "They rejected my application. Can I try again?",
+  "expected": [
+   "applying.md > If your application is declined"
+  ],
+  "note": "'rejected' vs 'declined'"
+ },
+ {
+  "id": "en06",
+  "lang": "en",
+  "question": "Can my wife and I take the loan together?",
+  "expected": [
+   "faq.md > Can I apply together with someone else?"
+  ],
+  "note": "'wife and I' vs 'joint'"
+ },
+ {
+  "id": "en07",
+  "lang": "en",
+  "question": "I'd like to pay on the 25th instead of the 5th. Is that possible?",
+  "expected": [
+   "faq.md > Can I change my monthly due date?"
+  ],
+  "note": "no shared keywords"
+ },
+ {
+  "id": "en08",
+  "lang": "en",
+  "question": "How much is the late fee?",
+  "expected": [
+   "rates_and_fees.md > Fees",
+   "faq.md > What happens if I miss a payment?"
+  ],
+  "note": "answer appears in 2 places",
+  "reference": "$15 or 5% of the missed instalment, whichever is higher, if the instalment is still unpaid 15 days after its due date."
+ },
+ {
+  "id": "en09",
+  "lang": "en",
+  "question": "Do I need to put up my house or car as security?",
+  "expected": [
+   "product_overview.md > Overview"
+  ],
+  "note": "'security' vs 'collateral'"
+ },
+ {
+  "id": "en10",
+  "lang": "en",
+  "question": "I'm 58, can I still get a loan?",
+  "expected": [
+   "product_overview.md > Who can apply"
+  ],
+  "note": "needs the age rule",
+  "reference": "Probably not: you must be no older than 60 at the end of the tenor, and the shortest tenor is 36 months (58 + 3 = 61)."
+ },
+ {
+  "id": "en11",
+  "lang": "en",
+  "question": "Can I use the money for my small shop?",
+  "expected": [
+   "product_overview.md > What you can use it for"
+  ],
+  "note": "'shop' vs 'small business'"
+ },
+ {
+  "id": "en12",
+  "lang": "en",
+  "question": "Can my interest rate go up later?",
+  "expected": [
+   "product_overview.md > Key features",
+   "rates_and_fees.md > Interest rates"
+  ],
+  "note": "'go up' vs 'fixed'"
+ },
+ {
+  "id": "en13",
+  "lang": "en",
+  "question": "Why do I pay more interest in total with the longer term?",
+  "expected": [
+   "rates_and_fees.md > How the monthly instalment is calculated"
+  ],
+  "note": ""
+ },
+ {
+  "id": "en14",
+  "lang": "en",
+  "question": "Will checking my chances hurt my credit score?",
+  "expected": [
+   "faq.md > Does running the pre-check affect my credit score?",
+   "how_the_precheck_works.md > Your credit score is not affected",
+   "applying.md > Step 1: Run the pre-check (optional)"
+  ],
+  "note": "'checking my chances' = the pre-check"
+ },
+ {
+  "id": "en15",
+  "lang": "en",
+  "question": "If the pre-check says likely, am I guaranteed the loan?",
+  "expected": [
+   "how_the_precheck_works.md > It is not a final decision"
+  ],
+  "note": "",
+  "reference": "No. The pre-check is an indication, not a loan offer or a final decision; the decision comes after applying and verification."
+ },
+ {
+  "id": "en16",
+  "lang": "en",
+  "question": "What things do you judge me on?",
+  "expected": [
+   "how_the_precheck_works.md > What the pre-check looks at"
+  ],
+  "note": "vague wording"
+ },
+ {
+  "id": "id01",
+  "lang": "id",
+  "question": "Apakah ada denda kalau saya melunasi pinjaman lebih awal?",
+  "expected": [
+   "early_repayment.md > Overview",
+   "product_overview.md > Key features",
+   "rates_and_fees.md > Fees"
+  ],
+  "note": "pair of en01",
+  "reference": "No. Repaying early, in full or in part, is free: there is no early repayment fee."
+ },
+ {
+  "id": "id02",
+  "lang": "id",
+  "question": "Berapa lama sampai pengajuan saya diputuskan?",
+  "expected": [
+   "applying.md > Step 3: Decision"
+  ],
+  "note": "pair of en04"
+ },
+ {
+  "id": "id03",
+  "lang": "id",
+  "question": "Kalau telat bayar cicilan, kena biaya berapa?",
+  "expected": [
+   "rates_and_fees.md > Fees",
+   "faq.md > What happens if I miss a payment?"
+  ],
+  "note": "pair of en08",
+  "reference": "$15 or 5% of the missed instalment, whichever is higher, if the instalment is still unpaid 15 days after its due date."
+ },
+ {
+  "id": "id04",
+  "lang": "id",
+  "question": "Apakah cek awal ini memengaruhi skor kredit saya?",
+  "expected": [
+   "faq.md > Does running the pre-check affect my credit score?",
+   "how_the_precheck_works.md > Your credit score is not affected",
+   "applying.md > Step 1: Run the pre-check (optional)"
+  ],
+  "note": "pair of en14"
+ },
+ {
+  "id": "id05",
+  "lang": "id",
+  "question": "Dokumen apa saja yang perlu saya siapkan untuk mengajukan?",
+  "expected": [
+   "applying.md > Step 2: Apply"
+  ],
+  "note": ""
+ },
+ {
+  "id": "ex01",
+  "lang": "en",
+  "question": "Is the grace period before the late fee 15 days?",
+  "expected": [
+   "rates_and_fees.md > Fees",
+   "faq.md > What happens if I miss a payment?"
+  ],
+  "note": "exact number: 15 days"
+ },
+ {
+  "id": "ex02",
+  "lang": "en",
+  "question": "Is 6.62% the lowest rate?",
+  "expected": [
+   "rates_and_fees.md > Interest rates"
+  ],
+  "note": "exact number: 6.62%",
+  "reference": "Yes. Rates range from 6.62% to 20.62% per year, so 6.62% is the lowest."
+ },
+ {
+  "id": "ex03",
+  "lang": "en",
+  "question": "Is $35,000 the maximum amount?",
+  "expected": [
+   "faq.md > Can I borrow more than $35,000?",
+   "product_overview.md > Key features"
+  ],
+  "note": "exact number: $35,000"
+ },
+ {
+  "id": "ex04",
+  "lang": "en",
+  "question": "Does the money arrive within 1 business day?",
+  "expected": [
+   "applying.md > Step 4: Sign and receive the money"
+  ],
+  "note": "exact term: 1 business day"
+ },
+ {
+  "id": "ex05",
+  "lang": "en",
+  "question": "Are my last 3 payslips enough as proof of income?",
+  "expected": [
+   "applying.md > Step 2: Apply"
+  ],
+  "note": "exact terms: 3 payslips"
+ },
+ {
+  "id": "no01",
+  "lang": "en",
+  "question": "What are your branch opening hours?",
+  "expected": [],
+  "note": "not in the documents",
+  "reference": ""
+ },
+ {
+  "id": "no02",
+  "lang": "en",
+  "question": "Do you offer mortgages?",
+  "expected": [],
+  "note": "a different product"
+ },
+ {
+  "id": "no03",
+  "lang": "en",
+  "question": "What's your customer service phone number?",
+  "expected": [],
+  "note": "not in the documents"
+ },
+ {
+  "id": "no04",
+  "lang": "en",
+  "question": "Can I pause my payments for a few months?",
+  "expected": [],
+  "note": "near miss: 'miss a payment' is related but doesn't answer it",
+  "reference": ""
+ },
+ {
+  "id": "no05",
+  "lang": "id",
+  "question": "Apakah saya bisa meminjam dalam rupiah?",
+  "expected": [],
+  "note": "near miss: amounts are in dollars, but currency choice isn't covered"
+ }
+]

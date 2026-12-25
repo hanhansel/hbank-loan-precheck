@@ -1,0 +1,368 @@
+{
+ "fingerprint": "7f13fb99b5fe7b383e94266907ed6e23469b313c6747f7c6c42befdc97bcca3f",
+ "chunks": [
+  {
+   "source": "applying.md",
+   "title": "Applying for a Personal Loan",
+   "topic": "application",
+   "section": "Step 1: Run the pre-check (optional)",
+   "sections": [
+    "Step 1: Run the pre-check (optional)"
+   ],
+   "header": "Applying for a Personal Loan - Step 1: Run the pre-check (optional)",
+   "text": "The pre-check shows whether your request is likely to be approved and what you could change. It does not affect your credit history."
+  },
+  {
+   "source": "applying.md",
+   "title": "Applying for a Personal Loan",
+   "topic": "application",
+   "section": "Step 2: Apply",
+   "sections": [
+    "Step 2: Apply"
+   ],
+   "header": "Applying for a Personal Loan - Step 2: Apply",
+   "text": "You can apply in the HBank app or at any branch. You will need:\n- a valid government ID;\n- proof of income: your last 3 payslips, or 6 months of bank statements if you are self-employed;\n- your current employer's name and your job title.\n\nIf HBank already holds up-to-date copies of these, you won't need to send them again."
+  },
+  {
+   "source": "applying.md",
+   "title": "Applying for a Personal Loan",
+   "topic": "application",
+   "section": "Step 3: Decision",
+   "sections": [
+    "Step 3: Decision"
+   ],
+   "header": "Applying for a Personal Loan - Step 3: Decision",
+   "text": "HBank usually gives a decision within **2 business days**. If HBank needs more information, we will contact you, and the decision may take longer."
+  },
+  {
+   "source": "applying.md",
+   "title": "Applying for a Personal Loan",
+   "topic": "application",
+   "section": "Step 4: Sign and receive the money",
+   "sections": [
+    "Step 4: Sign and receive the money"
+   ],
+   "header": "Applying for a Personal Loan - Step 4: Sign and receive the money",
+   "text": "If your loan is approved, you will receive a loan agreement showing the amount, tenor, rate, monthly instalment and total interest. After you sign it, the money is paid into your HBank account within **1 business day**."
+  },
+  {
+   "source": "applying.md",
+   "title": "Applying for a Personal Loan",
+   "topic": "application",
+   "section": "If your application is declined",
+   "sections": [
+    "If your application is declined"
+   ],
+   "header": "Applying for a Personal Loan - If your application is declined",
+   "text": "You will receive the main reasons. You can apply again later, for example after your income or credit history changes, or with a different amount or tenor."
+  },
+  {
+   "source": "early_repayment.md",
+   "title": "Early Repayment and Extra Payments",
+   "topic": "early_repayment",
+   "section": "Overview",
+   "sections": [
+    "Overview"
+   ],
+   "header": "Early Repayment and Extra Payments - Overview",
+   "text": "You can repay your HBank Personal Loan early at any time, in full or in part. **There is no early repayment fee.**"
+  },
+  {
+   "source": "early_repayment.md",
+   "title": "Early Repayment and Extra Payments",
+   "topic": "early_repayment",
+   "section": "Repaying the whole loan",
+   "sections": [
+    "Repaying the whole loan"
+   ],
+   "header": "Early Repayment and Extra Payments - Repaying the whole loan",
+   "text": "1. Ask for a payoff amount in the HBank app or at a branch. The payoff amount is the remaining balance plus interest up to the payoff date.\n2. Make sure the payoff amount is in your HBank account on that date.\n3. The loan is closed once the payment is received. Interest stops on the payoff date."
+  },
+  {
+   "source": "early_repayment.md",
+   "title": "Early Repayment and Extra Payments",
+   "topic": "early_repayment",
+   "section": "Making extra payments",
+   "sections": [
+    "Making extra payments"
+   ],
+   "header": "Early Repayment and Extra Payments - Making extra payments",
+   "text": "You can pay more than your monthly instalment whenever you like. Extra payments reduce the amount you still owe, so you pay less interest overall.\n\nWhen you make an extra payment, you can choose to:\n- **keep the same monthly instalment** and finish the loan sooner, or\n- **keep the same end date** and lower your remaining monthly instalments.\n\nIf you don't choose, HBank keeps the same instalment and shortens the tenor."
+  },
+  {
+   "source": "early_repayment.md",
+   "title": "Early Repayment and Extra Payments",
+   "topic": "early_repayment",
+   "section": "Things to know",
+   "sections": [
+    "Things to know"
+   ],
+   "header": "Early Repayment and Extra Payments - Things to know",
+   "text": "- An extra payment does not replace your next monthly instalment. Your regular instalment is still due on its usual date.\n- Early repayment does not change your interest rate for any remaining balance."
+  },
+  {
+   "source": "faq.md",
+   "title": "Frequently Asked Questions",
+   "topic": "faq",
+   "section": "Does running the pre-check affect my credit score?",
+   "sections": [
+    "Does running the pre-check affect my credit score?"
+   ],
+   "header": "Frequently Asked Questions - Does running the pre-check affect my credit score?",
+   "text": "No. The pre-check uses information HBank already holds and does not create a credit inquiry."
+  },
+  {
+   "source": "faq.md",
+   "title": "Frequently Asked Questions",
+   "topic": "faq",
+   "section": "How long is a pre-check result valid?",
+   "sections": [
+    "How long is a pre-check result valid?"
+   ],
+   "header": "Frequently Asked Questions - How long is a pre-check result valid?",
+   "text": "A pre-check result reflects your information on the day you run it. If your income, debts or credit history change, run it again."
+  },
+  {
+   "source": "faq.md",
+   "title": "Frequently Asked Questions",
+   "topic": "faq",
+   "section": "Can I apply together with someone else?",
+   "sections": [
+    "Can I apply together with someone else?"
+   ],
+   "header": "Frequently Asked Questions - Can I apply together with someone else?",
+   "text": "No. The HBank Personal Loan is for one borrower. Joint applications are not available."
+  },
+  {
+   "source": "faq.md",
+   "title": "Frequently Asked Questions",
+   "topic": "faq",
+   "section": "Can I change my monthly due date?",
+   "sections": [
+    "Can I change my monthly due date?"
+   ],
+   "header": "Frequently Asked Questions - Can I change my monthly due date?",
+   "text": "Yes, once during the loan, in the HBank app or at a branch. Your instalment amount may change slightly because of the extra or fewer days of interest."
+  },
+  {
+   "source": "faq.md",
+   "title": "Frequently Asked Questions",
+   "topic": "faq",
+   "section": "What happens if I miss a payment?",
+   "sections": [
+    "What happens if I miss a payment?"
+   ],
+   "header": "Frequently Asked Questions - What happens if I miss a payment?",
+   "text": "Please pay as soon as you can. If an instalment is still unpaid 15 days after its due date, a late payment fee applies ($15 or 5% of the missed instalment, whichever is higher). Missed payments are reported to credit bureaus and can affect your credit history. If you are having difficulty paying, contact HBank early: we may be able to help."
+  },
+  {
+   "source": "faq.md",
+   "title": "Frequently Asked Questions",
+   "topic": "faq",
+   "section": "Can I borrow more than $35,000?",
+   "sections": [
+    "Can I borrow more than $35,000?"
+   ],
+   "header": "Frequently Asked Questions - Can I borrow more than $35,000?",
+   "text": "Not with the HBank Personal Loan. The maximum is $35,000."
+  },
+  {
+   "source": "faq.md",
+   "title": "Frequently Asked Questions",
+   "topic": "faq",
+   "section": "Why can't I choose 60 months?",
+   "sections": [
+    "Why can't I choose 60 months?"
+   ],
+   "header": "Frequently Asked Questions - Why can't I choose 60 months?",
+   "text": "The 60-month tenor is not available for every credit profile. If it isn't offered to you, the 36-month tenor may still be."
+  },
+  {
+   "source": "faq.md",
+   "title": "Frequently Asked Questions",
+   "topic": "faq",
+   "section": "What are HBank's exact approval criteria?",
+   "sections": [
+    "What are HBank's exact approval criteria?"
+   ],
+   "header": "Frequently Asked Questions - What are HBank's exact approval criteria?",
+   "text": "HBank doesn't publish its internal limits or scoring details. The pre-check shows the main reasons for your result and what you could change."
+  },
+  {
+   "source": "faq.md",
+   "title": "Frequently Asked Questions",
+   "topic": "faq",
+   "section": "Can the assistant show me another customer's information?",
+   "sections": [
+    "Can the assistant show me another customer's information?"
+   ],
+   "header": "Frequently Asked Questions - Can the assistant show me another customer's information?",
+   "text": "No. You can only see your own information."
+  },
+  {
+   "source": "how_the_precheck_works.md",
+   "title": "How the HBank Loan Pre-Check Works",
+   "topic": "precheck",
+   "section": "Overview",
+   "sections": [
+    "Overview"
+   ],
+   "header": "How the HBank Loan Pre-Check Works - Overview",
+   "text": "The pre-check tells you, before you apply, whether a loan is likely to be approved, the main reasons, and what you could change. It takes a few seconds."
+  },
+  {
+   "source": "how_the_precheck_works.md",
+   "title": "How the HBank Loan Pre-Check Works",
+   "topic": "precheck",
+   "section": "It is not a final decision",
+   "sections": [
+    "It is not a final decision"
+   ],
+   "header": "How the HBank Loan Pre-Check Works - It is not a final decision",
+   "text": "The pre-check is an indication, not a loan offer or a final decision. The final decision is made when you apply, after HBank verifies your information."
+  },
+  {
+   "source": "how_the_precheck_works.md",
+   "title": "How the HBank Loan Pre-Check Works",
+   "topic": "precheck",
+   "section": "Your credit score is not affected",
+   "sections": [
+    "Your credit score is not affected"
+   ],
+   "header": "How the HBank Loan Pre-Check Works - Your credit score is not affected",
+   "text": "The pre-check uses information HBank already holds about you. It does not create a new credit application or a credit inquiry, so running it, even several times, does not affect your credit history."
+  },
+  {
+   "source": "how_the_precheck_works.md",
+   "title": "How the HBank Loan Pre-Check Works",
+   "topic": "precheck",
+   "section": "The four possible results",
+   "sections": [
+    "The four possible results"
+   ],
+   "header": "How the HBank Loan Pre-Check Works - The four possible results",
+   "text": "| Result | Meaning |\n|---|---|\n| **Likely** | Your request looks likely to be approved. |\n| **Borderline** | Your request could go either way. Changing the amount or tenor may help. |\n| **Unlikely** | Your request is unlikely to be approved automatically. This is not a judgement about you, and it does not mean you would fail to repay. |\n| **Not eligible** | Your request does not meet one of the basic requirements for this loan. The result explains which one. |"
+  },
+  {
+   "source": "how_the_precheck_works.md",
+   "title": "How the HBank Loan Pre-Check Works",
+   "topic": "precheck",
+   "section": "What the pre-check looks at",
+   "sections": [
+    "What the pre-check looks at"
+   ],
+   "header": "How the HBank Loan Pre-Check Works - What the pre-check looks at",
+   "text": "The pre-check considers four groups of factors:\n- **Affordability:** how the monthly instalment, and your existing debt payments, compare with your income.\n- **Credit history:** how you have managed credit in the past.\n- **Loan choice:** the amount, tenor and purpose you choose.\n- **Stability:** your employment and housing situation.\n\nHBank does not share its internal limits, cut-offs or scoring details. This protects the fairness and security of the process."
+  },
+  {
+   "source": "how_the_precheck_works.md",
+   "title": "How the HBank Loan Pre-Check Works",
+   "topic": "precheck",
+   "section": "\"What to change\" suggestions",
+   "sections": [
+    "\"What to change\" suggestions"
+   ],
+   "header": "How the HBank Loan Pre-Check Works - \"What to change\" suggestions",
+   "text": "If your result is not \"likely\", the pre-check may suggest a different amount or tenor that would give a better result. If no simple change helps, it says so and explains the main concerns. Some factors, like credit history, improve over time rather than through a different loan choice."
+  },
+  {
+   "source": "how_the_precheck_works.md",
+   "title": "How the HBank Loan Pre-Check Works",
+   "topic": "precheck",
+   "section": "Your data",
+   "sections": [
+    "Your data"
+   ],
+   "header": "How the HBank Loan Pre-Check Works - Your data",
+   "text": "The pre-check only uses your own information. HBank staff and the HBank assistant cannot show you another customer's information."
+  },
+  {
+   "source": "product_overview.md",
+   "title": "HBank Personal Loan \u2013 Product Overview",
+   "topic": "product",
+   "section": "Overview",
+   "sections": [
+    "Overview"
+   ],
+   "header": "HBank Personal Loan \u2013 Product Overview - Overview",
+   "text": "The HBank Personal Loan is an unsecured instalment loan for existing HBank customers. You borrow a fixed amount, then repay it in equal monthly instalments over a fixed term. No collateral is needed."
+  },
+  {
+   "source": "product_overview.md",
+   "title": "HBank Personal Loan \u2013 Product Overview",
+   "topic": "product",
+   "section": "Key features",
+   "sections": [
+    "Key features"
+   ],
+   "header": "HBank Personal Loan \u2013 Product Overview - Key features",
+   "text": "- **Loan amount:** from $1,000 to $35,000.\n- **Tenor (term):** 36 months or 60 months. The 60-month tenor is not available for every credit profile.\n- **Fixed rate:** your yearly interest rate is set when the loan starts and does not change for the whole tenor.\n- **Equal monthly instalments:** the same amount every month, paid automatically from your HBank account.\n- **No setup fee:** HBank does not charge an origination or administration fee.\n- **Free early repayment:** you can pay extra or repay the whole loan at any time without a penalty."
+  },
+  {
+   "source": "product_overview.md",
+   "title": "HBank Personal Loan \u2013 Product Overview",
+   "topic": "product",
+   "section": "What you can use it for",
+   "sections": [
+    "What you can use it for"
+   ],
+   "header": "HBank Personal Loan \u2013 Product Overview - What you can use it for",
+   "text": "Common purposes include consolidating other debts, paying off credit cards, home improvements, a car, a major purchase, medical costs, a wedding, moving, education, a holiday or a small business. You choose the purpose when you apply. The purpose you choose is one of the factors considered in the pre-check."
+  },
+  {
+   "source": "product_overview.md",
+   "title": "HBank Personal Loan \u2013 Product Overview",
+   "topic": "product",
+   "section": "Who can apply",
+   "sections": [
+    "Who can apply"
+   ],
+   "header": "HBank Personal Loan \u2013 Product Overview - Who can apply",
+   "text": "To apply, you must:\n- be an existing HBank customer;\n- be at least 21 years old when you apply, and no older than 60 at the end of the loan tenor;\n- have employment information on file with HBank.\n\nMeeting these requirements does not guarantee approval. Every application is assessed individually."
+  },
+  {
+   "source": "product_overview.md",
+   "title": "HBank Personal Loan \u2013 Product Overview",
+   "topic": "product",
+   "section": "Before you apply: the pre-check",
+   "sections": [
+    "Before you apply: the pre-check"
+   ],
+   "header": "HBank Personal Loan \u2013 Product Overview - Before you apply: the pre-check",
+   "text": "You can use the HBank Loan Pre-Check to see whether a loan is likely to be approved, why, and what you could change. See \"How the HBank Loan Pre-Check Works\" for details."
+  },
+  {
+   "source": "rates_and_fees.md",
+   "title": "Rates and Fees",
+   "topic": "fees",
+   "section": "Interest rates",
+   "sections": [
+    "Interest rates"
+   ],
+   "header": "Rates and Fees - Interest rates",
+   "text": "HBank Personal Loan rates are **fixed** and range from **6.62% to 20.62% per year**.\n\nThe rate offered to you depends on:\n- **your credit history**: a stronger credit history usually means a lower rate;\n- **the tenor you choose**: 60-month loans have higher rates than 36-month loans.\n\nYour exact rate is shown in the pre-check result and confirmed in your loan offer. HBank does not publish the internal criteria used to set individual rates."
+  },
+  {
+   "source": "rates_and_fees.md",
+   "title": "Rates and Fees",
+   "topic": "fees",
+   "section": "How the monthly instalment is calculated",
+   "sections": [
+    "How the monthly instalment is calculated"
+   ],
+   "header": "Rates and Fees - How the monthly instalment is calculated",
+   "text": "Your instalment is a fixed monthly amount that repays the loan and its interest exactly by the end of the tenor (a standard amortising loan). Early in the loan, a larger share of each instalment is interest; later, a larger share repays the amount you borrowed.\n\nChoosing a longer tenor lowers the monthly instalment, but you pay interest for longer and at a higher rate, so the **total interest is higher**. The pre-check shows both the monthly instalment and the total interest so you can compare."
+  },
+  {
+   "source": "rates_and_fees.md",
+   "title": "Rates and Fees",
+   "topic": "fees",
+   "section": "Fees",
+   "sections": [
+    "Fees"
+   ],
+   "header": "Rates and Fees - Fees",
+   "text": "| Fee | Amount |\n|---|---|\n| Origination / setup fee | None |\n| Early repayment (full or partial) | None |\n| Late payment fee | $15 or 5% of the missed instalment, whichever is higher |\n| Annual or monthly account fee | None |\n\nA late payment fee is charged once per missed instalment, if the instalment is still unpaid 15 days after its due date."
+  }
+ ]
+}

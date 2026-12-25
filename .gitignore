@@ -1,0 +1,7 @@
+﻿data/
+kaggle.json
+.ipynb_checkpoints/
+__pycache__/
+.env
+models/chunk_experiments/
+.venv/

@@ -1,0 +1,6 @@
+streamlit==1.55.0
+pandas==2.3.3
+numpy==2.2.6
+xgboost==3.2.0
+google-genai==2.33.0
+python-dotenv==1.2.4

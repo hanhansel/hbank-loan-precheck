@@ -1,0 +1,66 @@
+{
+  "features": [
+    "annual_inc",
+    "emp_years",
+    "fico",
+    "term_months",
+    "pti",
+    "dti",
+    "loan_amnt",
+    "purpose",
+    "home_ownership",
+    "inq_last_6mths",
+    "revol_util",
+    "delinq_2yrs",
+    "open_acc",
+    "total_acc",
+    "pub_rec",
+    "mort_acc",
+    "credit_history_years"
+  ],
+  "categorical": [
+    "purpose",
+    "home_ownership"
+  ],
+  "dtypes": {
+    "annual_inc": "float64",
+    "emp_years": "int64",
+    "fico": "float64",
+    "term_months": "int64",
+    "pti": "float64",
+    "dti": "float64",
+    "loan_amnt": "float64",
+    "inq_last_6mths": "float64",
+    "revol_util": "float64",
+    "delinq_2yrs": "float64",
+    "open_acc": "float64",
+    "total_acc": "float64",
+    "pub_rec": "float64",
+    "mort_acc": "float64",
+    "credit_history_years": "float64"
+  },
+  "categories": {
+    "purpose": [
+      "car",
+      "credit_card",
+      "debt_consolidation",
+      "home_improvement",
+      "house",
+      "major_purchase",
+      "medical",
+      "moving",
+      "other",
+      "small_business",
+      "vacation",
+      "wedding"
+    ],
+    "home_ownership": [
+      "MORTGAGE",
+      "OTHER",
+      "OWN",
+      "RENT"
+    ]
+  },
+  "best_iteration": 872,
+  "notes": "Model A: XGBoost, 17 features, Lending Club matured loans (2007-2015). Test ROC-AUC 0.678, PR-AUC 0.255."
+}
